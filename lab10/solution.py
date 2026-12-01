@@ -34,3 +34,12 @@ def matrix_multiply(
     left: list[list[float]], right: list[list[float]]
 ) -> list[list[float]]:
     return (np.array(left) @ np.array(right)).tolist()
+
+def transpose_matrix(matrix: list[list[float]]) -> list[list[float]]:
+    return np.array(matrix).T.tolist()
+
+def solve_system(
+    matrix: list[list[float]], vector: list[float]
+) -> list[float]:
+    solution = np.linalg.solve(np.array(matrix), np.array(vector))
+    return np.round(solution, 6).tolist()
