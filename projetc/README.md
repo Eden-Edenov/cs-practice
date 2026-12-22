@@ -8,7 +8,6 @@
 ## Данные
 Открытый набор Superstore Sales Dataset, CSV `data/source.csv`.
 Источник: https://github.com/larryt2003/Superstore-Sales-Dataset-2015-2018
-Файл автоматически скачивается при первом запуске `src/load_data.py`, если его ещё нет.
 
 Одна строка соответствует товарной позиции заказа. Основные поля: Order Date, Category, Region, Sales, Quantity, Profit.
 
